@@ -1,0 +1,10 @@
+ scope refers to the region of the code where a variable, function, or object is defined
+  and accessible.
+
+
+1. Global Binding: In the global scope, this refers to the global object (usually window or global).
+2. Function Binding: Inside a function, this refers to the context in which the function is called.
+3. Method Binding: When a function is called as a method of an object, this refers to the object.
+4. Constructor Binding: When a function is called with the new keyword, this refers to the newly created object.
+5. Arrow Function Binding: Arrow functions inherit the this context from their surrounding scope.
+

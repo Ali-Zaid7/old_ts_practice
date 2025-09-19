@@ -1,0 +1,20 @@
+
+//Enums
+Enums in TypeScript are a way to define a set of named values. They allow you to define a set of
+ named constants, making your code more readable and maintainable.
+
+// Generics
+ in TypeScript allow you to create reusable functions, classes, and interfaces
+  that can work with multiple types, while still maintaining type safety.
+             Geneerics are a way to create reusable functions, classes, and interface
+that can work with multiple types, while still maintaining type safety.
+
+Properties:
+Properties are data members of a class or object that store values. They are essentially
+ variables that are part of a class or object.
+
+
+Methods:
+Methods are functions that are part of a class/object. They are used to perform
+ actions or operations on the object's properties.
+

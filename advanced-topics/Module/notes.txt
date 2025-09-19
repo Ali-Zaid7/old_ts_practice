@@ -1,0 +1,7 @@
+// Module
+//Module is like a container for code .It helps to keep code by letting you split it into a
+//seperate files .You can export things (function/variabe) from one module and import them into 
+// another module to reuse them.
+
+//Module types
+                    
